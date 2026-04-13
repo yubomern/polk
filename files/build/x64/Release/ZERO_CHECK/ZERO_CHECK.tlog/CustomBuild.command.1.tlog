@@ -1,0 +1,10 @@
+^C:\USERS\HP\DESKTOP\APPCMAKECPP\FILES\BUILD\CMAKEFILES\0B51EF88D0A593AE56694CF10B1D9077\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hp/Desktop/appcmakecpp/files -BC:/Users/hp/Desktop/appcmakecpp/files/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/hp/Desktop/appcmakecpp/files/build/CaisseStockApp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\ed3e8b19fc98396d30cbdefc553c53ce\sqlite3-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\7e27b7eceae415708535b1b6a5dcd4de\sqlite3-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\3a15ce6695b0d9cf399c9022bbd3af06\sqlite3-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\hp\Desktop\appcmakecpp\build\_deps\sqlite3-subbuild\CMakeFiles\sqlite3-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8A84B12D-F5AF-3F9A-A6BE-923A410A3EAB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

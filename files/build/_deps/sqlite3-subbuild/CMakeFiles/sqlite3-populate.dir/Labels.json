@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/sqlite3-populate"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/7f2641a2a8e766ec7feea1fbbd469ebb/sqlite3-populate.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/2dc40caaf93d6c9e1d9981c0d8bfa824/sqlite3-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/CMakeFiles/8ef6fcb095a479d68712cd2502a173e8/sqlite3-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sqlite3-populate"
+		],
+		"name" : "sqlite3-populate"
+	}
+}

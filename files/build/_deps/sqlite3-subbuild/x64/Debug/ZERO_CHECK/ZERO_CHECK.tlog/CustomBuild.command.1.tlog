@@ -1,0 +1,10 @@
+^C:\USERS\HP\DESKTOP\APPCMAKECPP\FILES\BUILD\_DEPS\SQLITE3-SUBBUILD\CMAKEFILES\7F2641A2A8E766EC7FEEA1FBBD469EBB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild -BC:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/hp/Desktop/appcmakecpp/files/build/_deps/sqlite3-subbuild/sqlite3-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
